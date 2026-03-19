@@ -3,64 +3,134 @@
 Click nbfs://nbhost/SystemFileSystem/Templates/Licenses/license-default.txt to change this license
 Click nbfs://nbhost/SystemFileSystem/Templates/Other/html.html to edit this template
 -->
+
 <html>
     <head>
-        <title>Ko esam iemācīkušies?</title>
-        <style>
-            body{background-color:lightblue;}
-            h1{font-size:56px;
-               text-align:center;}
-            p{font-size:20px;
-            color:grey;}
-        img {margin-left:20px; 
-        margin-top:0px;}
-         video {margin-left:20px; 
-        margin-top:0px;}
-        li{font-size:36px;}
-        a{font-size:40px; margin-left:1480px;}
-        
-        </style>
-   
-        
-        
-        
+        <title>Ko esam iemācījušies?</title>
+       
         <meta charset="UTF-8">
         <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <link rel="stylesheet" href="https://www.w3schools.com/w3css/5/w3.css">
+        <link rel="stylesheet" href="style.css" type="text/css"/>
+
+        <style>
+            body{background-color:lightblue;}
+            h1{font-size:70px;
+               text-align:center;}
+            p{font-size:30px;
+            color:grey;
+            text-align:center;
+            max-width:1200px;
+            }
+            img {margin-left:20px; 
+            margin-top:0px;}
+            video {margin-left:20px; 
+            margin-top:0px;}
+            li{font-size:50px;}
+            a{font-size:35px; margin-left:0px;} /* margin-left:1480px izņemts, lai navigācija strādātu */
+            html {scroll-padding-top: 80px;}
+            ol{margin-left:50px;}
+        
+        </style>
     </head>
     <body>
+       
+        <div class="w3-top">
+            <div class="w3-bar w3-blue">
+               <a href="#Vektorgrafika" class="w3-bar-item w3-button">Vektorgrafika</a>
+               <a href="#Rakstgrafika" class="w3-bar-item w3-button">Rakstgrafika</a>
+                <a href="#Videomontēšana" class="w3-bar-item w3-button">Videomontēšana</a>
+                <a href="#3D modelēšana" class="w3-bar-item w3-button">3D modelēšana</a>
+                <a href="#Tekstapstrāde" class="w3-bar-item w3-button">Tekstapstrāde</a>
+                <a href="#Excel" class="w3-bar-item w3-button">Excel</a>
+                 <a href="otrais.html" class="w3-bar-item w3-button">Individuālā tēma</a>
+            </div>
+        </div>
+
+        <!-- nobīde, lai saturs nav zem navigācijas -->
+        <div style="margin-top:70px;"></div>
+        
         <h1>Ko mēs esam iemācījušies?</h1>
       
-            <ul>
-            <li>Rakstgrafika</li>
-            </ul>
-       
-        <img src="images/Varis_logo_real.png" alt="Dzemperis LOGO" style="width:150px;height:165px; ;" >
-       
-          <ul>
-            <li>Videomontēšana</li>
-          </ul>
-         <video style="width:150px;height:120px;" controls>
-            <source src="images/datorika_video_kubs.mp4" type="video/mp4"> -->
-               Video nestrada!
-                  </video>
-        <ul>
-            <li>3D modelēšana</li>
-        </ul>
-       <img src="images/kubs.png" alt="Dzemperis LOGO" style="width:150px;height:165px; ;" >
-        <ul> 
-            <li>Tekstapstrāde</li>
-        </ul>
-       <img src="images/word_logo.png" alt="Excel LOGO" style="width:150px;height:150px; ;" >
-       <ul>
-            <li>Excel</li>
+        <ol>
             
-          </ul>
-        <img src="images/Excel_logo.png" alt="Excel LOGO" style="width:150px;height:150px; ;" >
-   
+            <li id="Vektorgrafika">Vektorgrafika</li>
+            
+           
+            <img src="uzmanību.gif" alt="GIF animācija" style="width:180px;height:165px;">
+            
+            <p>Mācību gada sākumā apguvu pamatus vektorgrafikā. Strādājot programmā “Gimp”, izveidoju GIF 
+            animāciju par savu individuālo tēmu. Mans darbs ir sakas palīdz labāk uztvert brīdinājumu par vajadzību būt 
+            uzmanīgam internetā. 
+            
+            <li id="Rakstgrafika">Rakstgrafika</li>
+           
+             <img src="images/Varis_logo_real.png" alt="Dzemperis LOGO" style="width:150px;height:165px;" >
+          
+             <p> Mazliet vēlāk iepazinos arī ar rakstgrafiku. Programmā “Inkscape” 
+              izstrādāju logo dažādiem uzņēmumiem. Viens no maniem darbiem ir sociālā uzņēmuma “Varis” logo.
+              Tajā redzama oranža jaka ar V burtu, kas simbolizē uzņēmuma nosaukumu. Krāsu izvēle un rokas forma 
+              atspoguļo darbinieku darbu un uzņēmuma būtību.
+              
+        
+       
+       
+       
+        
+            <li id="Videomontēšana">Videomontēšana</li>
+            
+       
+        <video style="width:150px;height:120px;" controls>
+            <source src="images/datorika_video_kubs.mp4" type="video/mp4">
+            Video nestrada!
+        </video>
+
+            <p>Šajā mācību gadā darbojāmies arī ar video montāžu. Es izveidoju īsu video, 
+            izmantojot programmu “Capcut”. Tajā parādīju 3D kuba izveides procesu, pievienojot video
+            fragmentus ar stundas darbu un kuba izstrādes procesu, fona mūziku,  dažādus pārejas efektus un tekstu.
+        
+            <li id="3D modelēšana">3D modelēšana</li>
+       
+        
+        <img src="images/kubs.png" alt="Dzemperis LOGO" style="width:150px;height:165px;" >
+            <P>Mums bija iespēja izmēģināt arī 3D modelēšanu un drukāšanu. Ar “Tinkercad” palīdzību veidoju 3D kuba
+            skaldnes ar uzņēmuma logo, kuras vēlāk izdrukāju un saliku kopā. Mans modelis balstīts uz dārzniecības un
+            lauksaimniecības uzņemumu "Sparģelis" logo.
+         
+            <li id="Tekstapstrāde">Tekstapstrāde</li>
+           
+        
+        <img src="images/word_logo.png" alt="Excel LOGO" style="width:150px;height:150px;" >
+         <p> Strādājot ar “Word”, apguvu teksta apstrādes pamatus. Veicu dažādus uzdevumus un izmantoju vairākus rīkus
+        stumdu darbu pilnveidošanā. Kā piemērs manā darbā ir sagatavots dokuments par manu individuālo tēmu –publisko datu aizsardzība, kur vairāk 
+        paskaidrots kas tas ir un kā rīkoties lai nosargātu savus datus, par dažādiem riskiem saistībā ar manu tēmu, kā arī par aizsardības
+        pārkāpumiem.
+        
+            <li id="Excel">Excel</li>
+            
+        </ol>
+        <img src="images/Excel_logo.png" alt="Excel LOGO" style="width:150px;height:150px;" >
+        <p>Programmā “Excel” es apguvu darbu ar izklājlapām un datu apstrādi. Veicu dažādus aprēķinus, izmantojot 
+        formulas un funkcijas, piemēram, SUM, AVERAGE un IF, kas palīdzēja automatizēt uzdevumus un iegūt precīzus 
+         rezultātus. Es arī mācījos sakārtot un analizēt datus, izmantojot kārtošanu un filtrēšanu. Šie uzdevumi
+        palīdzēja man labāk saprast, kā organizēt informāciju un efektīvi ar to strādāt.
+        <br>
+        <br>
+        <br>
+        <br>
+        <br>
+        <br>
         <br>
         <br>
         <br>
         
         <a href="css/excelKD2026.xlsx" download> Lejupielādēt Excel failu </a>
+   
+    <li>Saites uz uzdevumiem:</li>
+    
+    <p>  <a href="dzer.html" download> dzer.html </a>
+    <p> <a href="dzerdaudz.html" download> dzerdaudz.html </a>
+    <p>  <a href="forma.html" download>forma.html</a>
+    
     </body>
 </html>

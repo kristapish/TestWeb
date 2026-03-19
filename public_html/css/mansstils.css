@@ -1,0 +1,98 @@
+/*
+Click nbfs://nbhost/SystemFileSystem/Templates/Licenses/license-default.txt to change this license
+Click nbfs://nbhost/SystemFileSystem/Templates/ClientSide/css.css to edit this template
+*/
+/* 
+    Created on : Mar 19, 2026, 2:54:31 PM
+    Author     : kbalcuns
+*/
+
+ body{background-color:lightblue;}
+            h1{font-size:70px;
+               text-align:center;}
+            p{font-size:30px;
+            color:grey;
+            text-align:center;
+            max-width:1200px;
+            }
+            img {margin-left:20px; 
+            margin-top:0px;}
+            video {margin-left:20px; 
+            margin-top:0px;}
+            li{font-size:50px;}
+            a{font-size:35px; margin-left:0px;} /* margin-left:1480px izņemts, lai navigācija strādātu */
+            html {scroll-padding-top: 80px;}
+            ol{margin-left:50px;}
+               body { background-color: buttonhighlight; }
+
+        h1 {
+            font-size: 56px;
+            text-align: center;
+        }
+
+        p {
+            font-size: 32px;
+            margin-left: 20px;
+            margin-right: 20px;
+            line-height: 1.6;
+        }
+
+        a { font-size: 40px; }
+
+        .links {
+            color: darkslateblue;
+            font-size: 24px;
+        }
+
+        img {
+            margin: 20px auto;
+            display: block;
+        }
+
+        html /* Samazināt navigācijas joslas augstumu */
+.w3-bar {
+    padding: 15px 20px; /* mazāks augšējais/apakšējais padding */
+    height: 60px;      /* noteikts augstums joslai */
+}
+
+/* Samazināt pogu tekstu navigācijā */
+.w3-bar .w3-button {
+    font-size: 14px;   /* mazāks teksts */
+    padding: 6px 10px; /* mazāks iekšējais padding */
+}
+
+/* Fiksētā navigācija */
+.w3-top {
+    position: fixed;
+    width: 100%;
+    top: 0;
+    z-index: 1000; /* lai navigācija vienmēr būtu virs teksta */
+}
+
+/* Scroll padding, lai josla nepārklāj sadaļas tekstu */
+html {
+    scroll-padding-top: 50px; /* pielāgo pēc jauna joslas augstuma */
+}
+.w3-top {
+    position: fixed;
+    top: 0;
+    width: 100%;
+    z-index: 1000;
+}
+
+/* Navigācijas josla ar flexbox izkārtojumu */
+.w3-bar {
+    display: flex;              /* aktivizē flexbox */
+    justify-content: space-around; /* vienmērīgi izkliedē pogas pa visu joslu */
+    align-items: center;        /* vertikāli centrē pogas */
+    padding: 5px 0;             /* mazāks augšējais/apakšējais padding */
+    background-color: #2196F3;  /* vai tava izvēlētā krāsa */
+}
+
+/* Navigācijas pogas */
+.w3-bar .w3-button {
+    font-size: 16px;       /* mazāks teksts, lai nebūtu pārblīvēts */
+    padding: 6px 12px;     /* mazāks iekšējais padding */
+    text-align: center;
+    flex-grow: 1;           /* katra poga aizņem vienādu vietu joslā */
+}

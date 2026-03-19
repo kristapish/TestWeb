@@ -1,160 +1,198 @@
 <!DOCTYPE html>
+
 <html>
 <head>
-<title>PERSONAS DATU DROŠĪBA</title>
+    <title>PERSONAS DATU DROŠĪBA</title>
 
-<style>
-body{background-color:buttonhighlight}
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-h1{
-font-size:56px;
-text-align:center
+    <link rel="stylesheet" href="https://www.w3schools.com/w3css/5/w3.css">
+
+    <style>
+        body { background-color: buttonhighlight; }
+
+        h1 {
+            font-size: 56px;
+            text-align: center;
+        }
+
+        p {
+            font-size: 32px;
+            margin-left: 20px;
+            margin-right: 20px;
+            line-height: 1.6;
+        }
+
+        a { font-size: 40px; }
+
+        .links {
+            color: darkslateblue;
+            font-size: 24px;
+        }
+
+        img {
+            margin: 20px auto;
+            display: block;
+        }
+
+        html /* Samazināt navigācijas joslas augstumu */
+.w3-bar {
+    padding: 15px 20px; /* mazāks augšējais/apakšējais padding */
+    height: 60px;      /* noteikts augstums joslai */
 }
 
-p{
-font-size:32px;
-margin-left:20px
+/* Samazināt pogu tekstu navigācijā */
+.w3-bar .w3-button {
+    font-size: 14px;   /* mazāks teksts */
+    padding: 6px 10px; /* mazāks iekšējais padding */
 }
 
-a{
-font-size:40px;
-margin-left:1480px
+/* Fiksētā navigācija */
+.w3-top {
+    position: fixed;
+    width: 100%;
+    top: 0;
+    z-index: 1000; /* lai navigācija vienmēr būtu virs teksta */
 }
 
-.links{
-color:darkslateblue;
-font-size:24px
+/* Scroll padding, lai josla nepārklāj sadaļas tekstu */
+html {
+    scroll-padding-top: 50px; /* pielāgo pēc jauna joslas augstuma */
+}
+.w3-top {
+    position: fixed;
+    top: 0;
+    width: 100%;
+    z-index: 1000;
 }
 
-img{
-margin-left:20px;
-margin-top:0px;
+/* Navigācijas josla ar flexbox izkārtojumu */
+.w3-bar {
+    display: flex;              /* aktivizē flexbox */
+    justify-content: space-around; /* vienmērīgi izkliedē pogas pa visu joslu */
+    align-items: center;        /* vertikāli centrē pogas */
+    padding: 5px 0;             /* mazāks augšējais/apakšējais padding */
+    background-color: #2196F3;  /* vai tava izvēlētā krāsa */
 }
 
-</style>
-
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-
+/* Navigācijas pogas */
+.w3-bar .w3-button {
+    font-size: 16px;       /* mazāks teksts, lai nebūtu pārblīvēts */
+    padding: 6px 12px;     /* mazāks iekšējais padding */
+    text-align: center;
+    flex-grow: 1;           /* katra poga aizņem vienādu vietu joslā */
+}
+    </style>
 </head>
 
 <body>
 
-<h1>Kas ir personas dati?</h1>
+    <!-- Navigācija -->
+    <div class="w3-top">
+        <div class="w3-bar w3-blue">
+            <a href="#kas-ir-personas-dati" class="w3-bar-item w3-button">Kas ir personas dati?</a>
+            <a href="#personas-datu-piemeri" class="w3-bar-item w3-button">Personas datu piemēri</a>
+            <a href="#ka-pasargat-sevi" class="w3-bar-item w3-button">Kā pasargāt sevi?</a>
+            <a href="#kurs-apstrada-datus" class="w3-bar-item w3-button">Kurš apstrādā personas datus?</a>
+            <a href="#kadi-ir-riski" class="w3-bar-item w3-button">Kādi ir riski?</a>
+            <a href="#kas-ir-identitates-zadziba" class="w3-bar-item w3-button">Kas ir identitātes zādzība?</a>
+            <a href="#personas-datu-parkapumi" class="w3-bar-item w3-button">Personas datu aizsardzības pārkāpumi</a>
+        </div>
+    </div>
 
-<p>
-“Personas dati” ir jebkura informācija, kas attiecas uz identificētu vai identificējamu fizisku personu (“datu subjekts”). 
-Identificējama fiziska persona ir tāda, kuru var tieši vai netieši identificēt, piemēram, pēc vārda, uzvārda, identifikācijas numura, atrašanās vietas datiem, 
-tiešsaistes identifikatora vai citiem fiziskās, ģenētiskās, ekonomiskās vai sociālās identitātes faktoriem.<br>
+    <!-- Nobīde zem navigācijas -->
+    <div style="margin-top:70px;"></div>
 
-<span class="links">
-https://eur-lex.europa.eu/legal-content/LV/TXT/HTML/?uri=CELEX:32016R0679
-</span>
-</p>
+    <!-- Sadaļas -->
+    <h1 id="kas-ir-personas-dati">Kas ir personas dati?</h1>
+    <p>
+        “Personas dati” ir jebkura informācija, kas attiecas uz identificētu vai identificējamu fizisku personu (“datu subjekts”). 
+        Identificējama fiziska persona ir tāda, kuru var tieši vai netieši identificēt, piemēram, pēc vārda, uzvārda, identifikācijas numura, atrašanās vietas datiem, 
+        tiešsaistes identifikatora vai citiem fiziskās, ģenētiskās, ekonomiskās vai sociālās identitātes faktoriem.<br>
+        <span class="links">
+            https://eur-lex.europa.eu/legal-content/LV/TXT/HTML/?uri=CELEX:32016R0679
+        </span>
+    </p>
 
+    <h1 id="personas-datu-piemeri">Personas datu piemēri</h1>
+    <p>
+        • vārds un uzvārds;<br>
+        • mājas adrese;<br>
+        • e-pasta adrese;<br>
+        • personas apliecības numurs;<br>
+        • atrašanās vietas dati;<br>
+        • IP adrese;<br>
+        • sīkdatnes ID;<br>
+        • bankas konti;<br>
+        • nodokļu pārskati;<br>
+        • biometriskie dati (piemēram, pirkstu nospiedumi);<br>
+        • sociālā nodrošinājuma numurs;<br>
+        • pases numurs;<br>
+        • testa rezultāti;<br>
+        • atzīmes skolā;<br>
+        • pārlūkošanas vēsture;<br>
+        • personas fotoattēls;<br>
+        • transportlīdzekļa reģistrācijas numurs u.c.<br>
+        <span class="links">
+            https://www.edpb.europa.eu/sme-data-protection-guide/faq-frequently-asked-questions/answer/what-personal-data_lv
+        </span>
+    </p>
 
-<h1>Personas datu piemēri</h1>
+    <h1 id="ka-pasargat-sevi">Kā pasargāt sevi?</h1>
+    <p>
+        Personas datus var padarīt anonīmus tādā veidā, ka persona nav vai vairs nav identificējama. 
+        Anonimizācija ir process, kurā izmanto dažādas metodes, lai padarītu personas datus anonīmus, 
+        tā ka nav iespējams identificēt konkrētu personu ar jebkādiem līdzekļiem.
+    </p>
 
-<p>
-• vārds un uzvārds;<br>
-• mājas adrese;<br>
-• e-pasta adrese;<br>
-• personas apliecības numurs;<br>
-• atrašanās vietas dati;<br>
-• IP adrese;<br>
-• sīkdatnes ID;<br>
-• bankas konti;<br>
-• nodokļu pārskati;<br>
-• biometriskie dati (piemēram, pirkstu nospiedumi);<br>
-• sociālā nodrošinājuma numurs;<br>
-• pases numurs;<br>
-• testa rezultāti;<br>
-• atzīmes skolā;<br>
-• pārlūkošanas vēsture;<br>
-• personas fotoattēls;<br>
-• transportlīdzekļa reģistrācijas numurs u. c.<br>
+    <h1 id="kurs-apstrada-datus">Kurš apstrādā personas datus?</h1>
+    <p>
+        Personas datu apstrādē var būt iesaistīti dažādi uzņēmumi vai organizācijas. Šajā procesā ir divas galvenās lomas:<br><br>
+        • datu pārzinis jeb administrators – pieņem lēmumus par personas datu apstrādes mērķiem un veidu;<br>
+        • datu apstrādātājs – saglabā un apstrādā datus datu pārziņa vārdā.<br>
+        <span class="links">
+            https://europa.eu/youreurope/business/dealing-with-customers/data-protection/data-protection-gdpr/index_lv.htm
+        </span>
+    </p>
 
-<span class="links">
-https://www.edpb.europa.eu/sme-data-protection-guide/faq-frequently-asked-questions/answer/what-personal-data_lv
-</span>
-</p>
+    <h1 id="kadi-ir-riski">Kādi ir riski?</h1>
+    <p>
+        Nevērīga apiešanās ar personas datiem vai iekrišana telefonkrāpnieku lamatās var novest pie identitātes zādzības, 
+        liela finansiāla kaitējuma un sabojātas kredītvēstures.<br>
+        <span class="links">
+            https://lvportals.lv/norises/369214-aktivizejusies-identitates-zagli-neapdomiga-personas-datu-atklasana-var-dargi-maksat-2024
+        </span>
+    </p>
 
+    <h1 id="kas-ir-identitates-zadziba">Kas ir identitātes zādzība?</h1>
+    <p>
+        Identitātes zādzība ir situācija, kad kāds nozog jūsu personas informāciju, lai veiktu krāpšanu. 
+        Tas bieži tiek darīts ar mērķi iegūt naudu vai citus labumus. 
+        Mūsdienās identitātes zādzība ir strauji augošs noziegums, kas var ietekmēt gandrīz ikvienu cilvēku.<br>
+        <span class="links">
+            https://www.mcafee.com/learn/what-is-identity-theft/
+        </span>
+    </p>
 
-<h1>Kā pasargāt sevi?</h1>
+    <h1 id="personas-datu-parkapumi">Personas datu aizsardzības pārkāpumi</h1>
+    <p>
+        Personas datu aizsardzības pārkāpums notiek tad, ja notiek nejauša vai nelikumīga personas datu iznīcināšana, 
+        nozaudēšana, pārveidošana vai neatļauta piekļuve tiem.<br><br>
+        Pārkāpumi var būt trīs veidu:<br>
+        1. Konfidencialitātes incidents – neatļauta piekļuve personas datiem;<br>
+        2. Integritātes incidents – neatļautas izmaiņas personas datos;<br>
+        3. Pieejamības incidents – piekļuve datiem tiek zaudēta vai dati tiek iznīcināti.<br><br>
+        Ja pārkāpums rada augstu risku personu tiesībām un brīvībām:<br>
+        • organizācijai jāpaziņo cietušajām personām;<br>
+        • 72 stundu laikā jāpaziņo Datu valsts inspekcijai;<br>
+        • jāizmeklē notikušais un jānovērš atkārtoti pārkāpumi.<br>
+        <span class="links">
+            https://www.dvi.gov.lv/lv/jaunums/dviskaidro-14102022
+        </span>
+    </p>
 
-<p>
-Personas datus var padarīt anonīmus tādā veidā, ka persona nav vai vairs nav identificējama. 
-Anonimizācija ir process, kurā izmanto dažādas metodes, lai padarītu personas datus anonīmus, 
-tā ka nav iespējams identificēt konkrētu personu ar jebkādiem līdzekļiem.
-</p>
-
-
-<h1>Kurš apstrādā personas datus?</h1>
-
-<p>
-Personas datu apstrādē var būt iesaistīti dažādi uzņēmumi vai organizācijas. 
-Šajā procesā ir divas galvenās lomas:<br><br>
-
-• datu pārzinis jeb administrators – pieņem lēmumus par personas datu apstrādes mērķiem un veidu;<br>
-• datu apstrādātājs – saglabā un apstrādā datus datu pārziņa vārdā.<br>
-
-<span class="links">
-https://europa.eu/youreurope/business/dealing-with-customers/data-protection/data-protection-gdpr/index_lv.htm
-</span>
-</p>
-
-
-<h1>Kādi ir riski?</h1>
-
-<p>
-Nevērīga apiešanās ar personas datiem vai iekrišana telefonkrāpnieku lamatās var novest pie identitātes zādzības, 
-liela finansiāla kaitējuma un sabojātas kredītvēstures.<br>
-
-<span class="links">
-https://lvportals.lv/norises/369214-aktivizejusies-identitates-zagli-neapdomiga-personas-datu-atklasana-var-dargi-maksat-2024
-</span>
-</p>
-
-
-<h1>Kas ir identitātes zādzība?</h1>
-
-<p>
-Identitātes zādzība ir situācija, kad kāds nozog jūsu personas informāciju, lai veiktu krāpšanu. 
-Tas bieži tiek darīts ar mērķi iegūt naudu vai citus labumus. 
-Mūsdienās identitātes zādzība ir strauji augošs noziegums, kas var ietekmēt gandrīz ikvienu cilvēku.<br>
-
-<span class="links">
-https://www.mcafee.com/learn/what-is-identity-theft/
-</span>
-</p>
-
-
-<h1>Personas datu aizsardzības pārkāpumi</h1>
-
-<p>
-Personas datu aizsardzības pārkāpums notiek tad, ja notiek nejauša vai nelikumīga personas datu iznīcināšana, 
-nozaudēšana, pārveidošana vai neatļauta piekļuve tiem.<br><br>
-
-Pārkāpumi var būt trīs veidu:<br>
-
-1. Konfidencialitātes incidents – neatļauta piekļuve personas datiem;<br>
-2. Integritātes incidents – neatļautas izmaiņas personas datos;<br>
-3. Pieejamības incidents – piekļuve datiem tiek zaudēta vai dati tiek iznīcināti.<br><br>
-
-Ja pārkāpums rada augstu risku personu tiesībām un brīvībām:<br>
-
-• organizācijai jāpaziņo cietušajām personām;<br>
-• 72 stundu laikā jāpaziņo Datu valsts inspekcijai;<br>
-• jāizmeklē notikušais un jānovērš atkārtoti pārkāpumi.<br>
-
-<span class="links">
-https://www.dvi.gov.lv/lv/jaunums/dviskaidro-14102022
-</span>
-</p>
-
-
-<img src="images/uzmanību.gif" alt="Data Security" style="width:300px;height:300px;display:block;margin:0 auto;">
-
+    <img src="images/uzmanību.gif" alt="Data Security" style="width:300px;height:300px;">
 
 </body>
 </html>
